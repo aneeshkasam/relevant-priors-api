@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+dist/
+build/
+*.zip
+public_eval.json
+public_eval_predictions.json
+
